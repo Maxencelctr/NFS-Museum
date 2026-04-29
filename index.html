@@ -1,0 +1,61 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NFS Museum</title>
+    <link rel="stylesheet" href="./src/css/styles.css" /> 
+        <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image.prod.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+  </head>
+  <body>
+    <a-scene 
+      mindar-image="imageTargetSrc: ./assets/targets/targets.mind;"
+      vr-mode-ui="enabled: false"
+      device-orientation-permission-ui="enabled: false">
+      <a-assets>
+        <img id="monet" src="./assets/img/claude-monet-tableau.jpg" />
+        <img id="toulouse" src="./assets/img/henri de toulouse.jpg" />
+        <img id="corbusier" src="./assets/img/Le corbusier.jpg" />
+        <img id="cezanne" src="./assets/img/Paul cezanne.jpg" />
+        <img id="gauguin" src="./assets/img/Paul gauguin.jpg" />
+      </a-assets>
+      <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+      <a-entity mindar-image-target="targetIndex: 0">
+        <a-plane
+          src="#cezanne"
+          position="0 0 0"
+          height="0.552"
+          width="1"></a-plane>
+      </a-entity>
+      <a-entity mindar-image-target="targetIndex: 1">
+        <a-plane
+          src="#gauguin"
+          position="0 0 0"
+          height="0.552"
+          width="1"></a-plane>
+      </a-entity>
+      <a-entity mindar-image-target="targetIndex: 2">
+        <a-plane
+          src="#toulouse"
+          position="0 0 0"
+          height="0.552"
+          width="1"></a-plane>
+      </a-entity>
+      <a-entity mindar-image-target="targetIndex: 3">
+        <a-plane
+          src="#corbusier"
+          position="0 0 0"
+          height="0.552"
+          width="1"></a-plane>
+      </a-entity>
+      <a-entity mindar-image-target="targetIndex: 4">
+        <a-plane
+          src="#monet"
+          position="0 0 0"
+          height="0.552"
+          width="1"></a-plane>
+      </a-entity>
+    </a-scene>
+  </body>
+</html>
