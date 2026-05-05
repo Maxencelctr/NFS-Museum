@@ -1,43 +1,43 @@
 const tableaux = {
   0: {
-    titre: "Le Plat de pommes",
-    auteur: "Paul Cézanne",
-    annee: "1877",
-    technique: "Huile sur toile",
-    dimensions: "45,8 cm × 54.7 cm",
-    description: "Dans Le Plat de pommes, Paul Cézanne représente une nature morte en apparence simple, mais construite avec une grande rigueur. Les pommes sont disposées sur une assiette, accompagnées d’une nappe et d’autres éléments, mais les perspectives sont volontairement déformées : la table semble instable, les angles ne coïncident pas parfaitement. Cézanne ne cherche pas à reproduire fidèlement la réalité, mais à structurer l’espace par la couleur et les formes. Les touches sont visibles, les volumes sont suggérés par des variations de teintes plutôt que par un modelé classique. L’ensemble donne une impression d’équilibre fragile, tout en posant les bases d’une nouvelle manière de représenter le réel qui influencera le cubisme."
-  },
-  1: {
-    titre: "Quand te maries-tu?",
-    auteur: "Paul Gauguin",
-    annee: "1899",
-    technique: "Huile sur toile",
-    dimensions: "101 cm × 77 cm",
-    description: "Dans Quand te maries-tu ?, Paul Gauguin représente deux femmes tahitiennes dans un décor tropical simplifié. L’une, assise au premier plan, regarde directement le spectateur avec une expression calme mais énigmatique, tandis que l’autre, en arrière-plan, adopte une posture plus symbolique. Les couleurs sont vives et non réalistes (roses, jaunes, verts), utilisées pour créer une harmonie visuelle plutôt qu’une reproduction fidèle. Gauguin privilégie des aplats de couleur et des contours marqués, influencés par l’art cloisonné. La scène évoque à la fois la vie quotidienne et une dimension symbolique liée aux traditions et à la spiritualité polynésiennes, tout en reflétant le regard occidental de l’artiste sur Tahiti."
-  },
-  2: {
-    titre: "Portrait de Suzanne Valabon",
-    auteur: "Henri de Toulouse-Lautrec",
-    annee: "1885",
-    technique: "Huile sur toile",
-    dimensions: "55 cm × 46 cm",
-    description: "Dans ce portrait, Henri de Toulouse-Lautrec représente Suzanne Valadon avec une approche directe et sans idéalisation. Le visage est traité avec des traits visibles et une certaine dureté, mettant en avant la personnalité forte du modèle. La posture est simple, presque figée, ce qui renforce l’attention sur l’expression et le regard. La palette reste sobre, avec des tons plutôt sombres et terreux, caractéristiques des débuts de Lautrec. L’ensemble donne une impression d’intimité et de réalisme brut, loin des portraits académiques idéalisés."
-  },
-  3: {
-    titre: "Taureau",
-    auteur: "Le Corbusier",
-    annee: "1952",
-    technique: "Lithographie",
-    dimensions: "65 cm × 50 cm",
-    description: "Œuvre graphique représentant un taureau de manière stylisée et expressive. Le Corbusier simplifie les formes pour aller à l’essentiel, avec des lignes épaisses et un contraste marqué. Le taureau devient presque un symbole : puissance, brutalité mais aussi énergie primitive. On retrouve une influence du cubisme et de l’art primitif, avec une volonté de traduire une idée plus qu’une représentation réaliste."
-  },
-  4: {
-    titre: "Saint-Georges-Majeur au crépuscule",
-    auteur: "Claude Monet",
-    annee: "1908",
+    titre: "Les Apôtres du Gala",
+    auteur: "Collectif Anonyme (très probablement eux-mêmes)",
+    annee: "Vers 2026",
     technique: "Huile sur toile",
     dimensions: "65 × 92 cm",
-    description: "Cette œuvre fait partie de la série que Claude Monet consacre à San Giorgio Maggiore lors de son séjour à Venise. Le peintre capture l’île et son église au moment du crépuscule, où la lumière devient diffuse et colorée. Les formes sont volontairement floues, presque dissoutes dans les reflets de l’eau, pour privilégier les effets de lumière et d’atmosphère. Les tons chauds du ciel contrastent avec les bleus et violets de la lagune, donnant une impression de calme et de contemplation. Monet ne cherche pas la précision architecturale mais plutôt à traduire une sensation visuelle fugace."
+    description: "Les Apôtres du Gala représente un groupe inséparable, connu pour apparaître systématiquement à chaque événement… parfois même avant qu’il ne commence officiellement.À travers une composition dynamique et des couleurs éclatées, l’œuvre capture l’énergie brute de ces individus dont la mission semble claire : être présents, visibles, et surtout, impossibles à ignorer. Leurs expressions et postures traduisent une forme de spontanéité maîtrisée, oscillant entre élégance et chaos organisé.Les lunettes en forme de cœur, récurrentes dans la scène, symbolisent une vision commune : voir chaque événement comme une opportunité d’ajouter du peps, du bruit, et potentiellement quelques décisions discutables."
+  },
+  1: {
+    titre: "Aimer ou ne pas Aimer",
+    auteur: "Pablo du BDE",
+    annee: "2019–2026",
+    technique: "Huile sur toile",
+    dimensions: "65 cm × 50 cm",
+    description: "Aimer ou ne pas Aimer représente un individu complexe, capable d’organiser une soirée de A à Z… puis d’en profiter comme si ce n’était absolument pas lui le responsable.À première vue, tout semble structuré : posture calme, regard posé, environnement maîtrisé. Mais en s’attardant un peu, on comprend vite que chaque forme géométrique correspond à une décision prise “sur le moment”, souvent après un “t’inquiète ça passe”.Le personnage illustre parfaitement ce paradoxe moderne : gérer une organisation carrée tout en gardant une capacité impressionnante à se laisser porter par l’ambiance. Certains détails laissent penser qu’il sait exactement ce qu’il fait… d’autres suggèrent fortement l’inverse."
+  },
+  2: {
+    titre: "Maximus Communicatus",
+    auteur: "Bartolomeo del Branding",
+    annee: "1598",
+    technique: "Huile sur bois",
+    dimensions: "55 cm × 46 cm",
+    description: "Cette œuvre représente Maximus Communicatus, figure majeure de la communication événementielle à la fin du XVIe siècle. Vêtu d’un habit richement orné de symboles cardiaques et d’inscriptions répétitives, il incarne la maîtrise absolue de la diffusion visuelle et de l’impact émotionnel.Les motifs “GALA 2026” présents sur l’ensemble du costume ne sont pas décoratifs, mais stratégiques : ils témoignent d’une compréhension précoce du principe de répétition marketing, consistant à ancrer un message dans l’esprit du public par une exposition constante."
+  },
+  3: {
+   titre: "Alana Lisa",
+    auteur: " Léonard de Debug",
+    annee: "1506",
+    technique: "Huile sur toile",
+    dimensions: "45,8 cm × 54.7 cm",
+    description: "Alana Lisa est une réinterprétation contemporaine d’un portrait emblématique de la Renaissance, incarnant la maîtrise subtile de l’expression et de la communication silencieuse. Le regard calme et le léger sourire énigmatique de la figure ont longtemps intrigué les historiens, certains y voyant la première forme de “message implicite maîtrisé”.Spécialiste de la diffusion d’information avant l’heure, Alana serait reconnue comme l’une des premières figures à avoir su transmettre un message clair… sans jamais trop en dire. Une qualité aujourd’hui essentielle dans l’art complexe de la communication institutionnelle"
+  },
+  4: {
+    titre: "Dacostos",
+    auteur: "Anonyme de l’Académie Numérique",
+    annee: "214 av. J.-C",
+    technique: "Marbre calcaire patiné",
+    dimensions: "101 cm × 77 cm",
+    description: "ette œuvre représente Dacostos, figure emblématique de la première ère du développement structuré. Sculpté dans un marbre clair aux veines irrégulières, le buste se distingue par son expression sereine et assurée, traduisant une maîtrise rare de son art.Selon les archives fictives de l’époque, Dacostos serait l’un des premiers à avoir conceptualisé une forme primitive de langage logique gravé directement dans la pierre. Les historiens évoquent des “scripts minéraux”, ancêtres supposés du PHP moderne, utilisés pour organiser des systèmes complexes bien avant l’invention des supports numériques."
   }
 };
 

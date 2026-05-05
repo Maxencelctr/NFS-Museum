@@ -9,32 +9,33 @@
     <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
   </head>
   <body>
+    <a href="index.html" id="back-button">Retour</a>
     <a-scene 
       mindar-image="imageTargetSrc: ./assets/targets/targets.mind;"
       vr-mode-ui="enabled: false"
       device-orientation-permission-ui="enabled: false">
       <a-assets>
-        <img id="monet" src="./assets/img/alana lisa.png" />
-        <img id="toulouse" src="./assets/img/dacostos.jpg" />
-        <img id="corbusier" src="./assets/img/maxime musee.jpg" />
-        <img id="cezanne" src="./assets/img/aime picassiette.png" />
-        <img id="gauguin" src="./assets/img/gala claude monet.jpg" />
+        <img id="Alana" src="./assets/img/alana lisa.png" />
+        <img id="Dacostos" src="./assets/img/dacostos.jpg" />
+        <img id="Maximus" src="./assets/img/maxime musee.jpg" />
+        <img id="Aime" src="./assets/img/aime picassiette.png" />
+        <img id="Gala" src="./assets/img/gala claude monet.jpg" />
       </a-assets>
       <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
       <a-entity mindar-image-target="targetIndex: 0">
-        <a-plane src="#cezanne" position="0 0 0" height="0.552" width="1"></a-plane>
+        <a-plane src="#Gala" position="0 0 0" height="0.552" width="1"></a-plane>
       </a-entity>
       <a-entity mindar-image-target="targetIndex: 1">
-        <a-plane src="#gauguin" position="0 0 0" height="0.552" width="1"></a-plane>
+        <a-plane src="#Aime" position="0 0 0" height="0.552" width="1"></a-plane>
       </a-entity>
       <a-entity mindar-image-target="targetIndex: 2">
-        <a-plane src="#toulouse" position="0 0 0" height="0.552" width="1"></a-plane>
+        <a-plane src="#Maximus" position="0 0 0" height="0.552" width="1"></a-plane>
       </a-entity>
       <a-entity mindar-image-target="targetIndex: 3">
-        <a-plane src="#corbusier" position="0 0 0" height="0.552" width="1"></a-plane>
+        <a-plane src="#Alana" position="0 0 0" height="0.552" width="1"></a-plane>
       </a-entity>
       <a-entity mindar-image-target="targetIndex: 4">
-        <a-plane src="#monet" position="0 0 0" height="0.552" width="1"></a-plane>
+        <a-plane src="#Dacostos" position="0 0 0" height="0.552" width="1"></a-plane>
       </a-entity>
     </a-scene>
 
