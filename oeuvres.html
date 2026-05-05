@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFS Museum – Accueil</title>
+    <link rel="stylesheet" href="src/css/museum.css" />
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo-link">
+            <img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum" class="logo-img">
+        </a>
+        <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a href="oeuvres.html" class="active">Oeuvres</a>
+            <a href="a-propos.html">À propos</a>
+            <button class="mobile-ar" onclick="window.location.href='./AR.html'">Lancer l'AR</button>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<div class="oeuvres-grid">
+
+    <a href="Description-dacostos.html" class="oeuvre-card">
+        <div class="oeuvre-img-wrap">
+            <img src="assets/img/dacostos.jpg" alt="Dacostos">
+        </div>
+
+        <div class="oeuvre-content">
+            <span class="oeuvre-type">Œuvre Numérique</span>
+            <h2>Dacostos</h2>
+            <p>
+                Une œuvre inspirée de la structure et de l'évolution du développement moderne.
+            </p>
+
+            <span class="oeuvre-link">Découvrir</span>
+        </div>
+    </a>
+
+    <a href="Description-alana-lisa.html" class="oeuvre-card">
+        <div class="oeuvre-img-wrap">
+            <img src="assets/img/alana lisa.png" alt="Alana Lisa">
+        </div>
+
+        <div class="oeuvre-content">
+            <span class="oeuvre-type">Portrait</span>
+            <h2>Alana Lisa</h2>
+            <p>
+                Une réinterprétation moderne d’un portrait emblématique inspiré de la Renaissance.
+            </p>
+
+            <span class="oeuvre-link">Découvrir</span>
+        </div>
+    </a>
+
+    <a href="Description-aime-picassiette.html" class="oeuvre-card">
+        <div class="oeuvre-img-wrap">
+            <img src="assets/img/aime picassiette.png" alt="Aimer ou ne pas Aimer">
+        </div>
+
+        <div class="oeuvre-content">
+            <span class="oeuvre-type">Art Contemporain</span>
+            <h2>Aimer ou ne pas Aimer</h2>
+            <p>
+                Une composition artistique représentant l’organisation, le chaos et la fête.
+            </p>
+
+            <span class="oeuvre-link">Découvrir</span>
+        </div>
+    </a>
+
+    <a href="Description-maxime-musee.html" class="oeuvre-card">
+        <div class="oeuvre-img-wrap">
+            <img src="assets/img/maxime musee.jpg" alt="Les Apôtres du Gala">
+        </div>
+
+        <div class="oeuvre-content">
+            <span class="oeuvre-type">Collectif</span>
+            <h2>Maximus Communicatus</h2>
+            <p>
+                Une œuvre mêlant textures, couleurs et expressions artistiques dans une composition libre et contemporaine
+            </p>
+
+            <span class="oeuvre-link">Découvrir</span>
+        </div>
+    </a>
+
+    <a href="Description-gala-monet.html" class="oeuvre-card landscape-card">
+        <div class="oeuvre-img-wrap">
+            <img src="assets/img/gala claude monet.jpg" alt="La Gala Impressionniste">
+        </div>
+
+        <div class="oeuvre-content">
+            <span class="oeuvre-type">Impressionnisme</span>
+            <h2>Les Apôtres du Gala</h2>
+            <p>
+                Une œuvre collective inspirée des jeux de lumière et des couleurs de Monet.
+            </p>
+
+            <span class="oeuvre-link">Découvrir</span>
+        </div>
+    </a>
+
+</div>
+
+    <footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a href="index.html"><img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum"></a>
+            <p class="footer-tagline">Un lieu de rencontre entre l'art, l'histoire et l'émotion.</p>
+        </div>
+
+        <div class="footer-col">
+            <h5>Navigation :</h5>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="oeuvres.html">Œuvres</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const toggle = document.getElementById('navToggle');
+    const nav = document.getElementById('mainNav');
+
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', open);
+    });
+</script>
+
+</body>
+</html>

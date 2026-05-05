@@ -5,10 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6e58cd63-c279-4789-8099-22a088f6e05b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/a-propos.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/accueil.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/img/NFSmuseum.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/css/museum.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Description-aime-picassiette.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Description-alana-lisa.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Description-dacostos.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Description-gala-monet.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Description-maxime-musee.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oeuvres.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/a-propos.html" beforeDir="false" afterPath="$PROJECT_DIR$/a-propos.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/accueil.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/css/museum.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/css/museum.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/js/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/js/app.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,15 +27,15 @@
     <execution />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="9" />
+    <option name="cachedIndexableFilesCount" value="32" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="JavaScript File" />
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -80,7 +88,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "acceuil,apropos",
+    "git-widget-placeholder": "page-description",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "list.type.of.created.stylesheet": "CSS",
@@ -130,5 +138,8 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/nfs_museum$accueil_html.dat" NAME="accueil.html Coverage Results" MODIFIED="1777975180311" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="WipCoverageRunner" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
   </component>
 </project>

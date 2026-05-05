@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFS Museum – Alana Lisa</title>
+  <link rel="stylesheet" href="src/css/museum.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum" class="logo-img">
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="oeuvres.html" class="active">Oeuvres</a>
+      <a href="a-propos.html">À propos</a>
+      <button class="mobile-ar" onclick="window.location.href='./AR.html'">Lancer l'AR</button>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="desc-page" aria-label="Description de l'œuvre">
+  <div class="desc-inner">
+    <div class="desc-image">
+      <div class="desc-frame">
+        <img src="assets/img/alana lisa.png" alt="Alana Lisa" />
+      </div>
+    </div>
+    <div class="desc-content">
+      <p class="desc-eyebrow">Présentation</p>
+      <h1 class="desc-title">Alana Lisa</h1>
+      <div class="desc-divider"></div>
+      <p class="desc-text">Alana Lisa est une réinterprétation contemporaine d’un portrait emblématique de la Renaissance, incarnant la maîtrise subtile de l’expression et de la communication silencieuse. Le regard calme et le léger sourire énigmatique de la figure ont longtemps intrigué les historiens, certains y voyant la première forme de “message implicite maîtrisé”.Spécialiste de la diffusion d’information avant l’heure, Alana serait reconnue comme l’une des premières figures à avoir su transmettre un message clair… sans jamais trop en dire. Une qualité aujourd’hui essentielle dans l’art complexe de la communication institutionnelle</p>
+      <div class="desc-meta">
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Auteur</span>
+          <span class="desc-meta-value">Léonard de Debug</span>
+        </div>
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Année</span>
+          <span class="desc-meta-value">1506</span>
+        </div>
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Technique</span>
+          <span class="desc-meta-value">Huile sur toile</span>
+        </div>
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Dimensions</span>
+          <span class="desc-meta-value">45,8 cm × 54.7 cm</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html"><img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum"></a>
+      <p class="footer-tagline">Un lieu de rencontre entre l'art, l'histoire et l'émotion.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigation :</h5>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="#">Présentation</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Autres liens :</h5>
+      <ul>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">Expositions</a></li>
+        <li><a href="#">Informations pratiques</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Suivez nous :</h5>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const nav    = document.getElementById('mainNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>
