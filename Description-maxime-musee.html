@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFS Museum – Maximus Communicatus</title>
+    <link rel="stylesheet" href="src/css/museum.css" />
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo-link">
+            <img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum" class="logo-img">
+        </a>
+        <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a href="oeuvres.html" class="active">Oeuvres</a>
+            <a href="a-propos.html">À propos</a>
+            <button class="mobile-ar" onclick="window.location.href='./AR.html'">Lancer l'AR</button>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main class="desc-page" aria-label="Description de l'œuvre">
+    <div class="desc-inner">
+        <div class="desc-image">
+            <div class="desc-frame">
+                <img src="assets/img/maxime musee.jpg" alt="Gala 2026" />
+            </div>
+        </div>
+        <div class="desc-content">
+            <p class="desc-eyebrow">Présentation</p>
+            <h1 class="desc-title">Maximus Communicatus</h1>
+            <div class="desc-divider"></div>
+            <p class="desc-text">Cette œuvre représente Maximus Communicatus, figure majeure de la communication événementielle à la fin du XVIe siècle. Vêtu d’un habit richement orné de symboles cardiaques et d’inscriptions répétitives, il incarne la maîtrise absolue de la diffusion visuelle et de l’impact émotionnel.Les motifs “GALA 2026” présents sur l’ensemble du costume ne sont pas décoratifs, mais stratégiques : ils témoignent d’une compréhension précoce du principe de répétition marketing, consistant à ancrer un message dans l’esprit du public par une exposition constante.</p>
+            <div class="desc-meta">
+                <div class="desc-meta-item">
+                    <span class="desc-meta-label">Auteur</span>
+                    <span class="desc-meta-value">Bartolomeo del Branding</span>
+                </div>
+                <div class="desc-meta-item">
+                    <span class="desc-meta-label">Année</span>
+                    <span class="desc-meta-value">1598</span>
+                </div>
+                <div class="desc-meta-item">
+                    <span class="desc-meta-label">Technique</span>
+                    <span class="desc-meta-value">Huile sur bois</span>
+                </div>
+                <div class="desc-meta-item">
+                    <span class="desc-meta-label">Dimensions</span>
+                    <span class="desc-meta-value">55 cm × 46 cm</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a href="index.html"><img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum"></a>
+            <p class="footer-tagline">Un lieu de rencontre entre l'art, l'histoire et l'émotion.</p>
+        </div>
+        <div class="footer-col">
+            <h5>Navigation :</h5>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#">Présentation</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h5>Autres liens :</h5>
+            <ul>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">Expositions</a></li>
+                <li><a href="#">Informations pratiques</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h5>Suivez nous :</h5>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const toggle = document.getElementById('navToggle');
+    const nav    = document.getElementById('mainNav');
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', open);
+    });
+</script>
+</body>
+</html>

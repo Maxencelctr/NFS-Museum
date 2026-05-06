@@ -37,7 +37,7 @@ const tableaux = {
     annee: "214 av. J.-C",
     technique: "Marbre calcaire patiné",
     dimensions: "101 cm × 77 cm",
-    description: "ette œuvre représente Dacostos, figure emblématique de la première ère du développement structuré. Sculpté dans un marbre clair aux veines irrégulières, le buste se distingue par son expression sereine et assurée, traduisant une maîtrise rare de son art.Selon les archives fictives de l’époque, Dacostos serait l’un des premiers à avoir conceptualisé une forme primitive de langage logique gravé directement dans la pierre. Les historiens évoquent des “scripts minéraux”, ancêtres supposés du PHP moderne, utilisés pour organiser des systèmes complexes bien avant l’invention des supports numériques."
+    description: "Cette œuvre représente Dacostos, figure emblématique de la première ère du développement structuré. Sculpté dans un marbre clair aux veines irrégulières, le buste se distingue par son expression sereine et assurée, traduisant une maîtrise rare de son art.Selon les archives fictives de l’époque, Dacostos serait l’un des premiers à avoir conceptualisé une forme primitive de langage logique gravé directement dans la pierre. Les historiens évoquent des “scripts minéraux”, ancêtres supposés du PHP moderne, utilisés pour organiser des systèmes complexes bien avant l’invention des supports numériques."
   }
 };
 

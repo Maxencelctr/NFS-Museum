@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFS Museum – Aimer ou ne pas Aimer</title>
+  <link rel="stylesheet" href="src/css/museum.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum" class="logo-img">
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="oeuvres.html" class="active">Oeuvres</a>
+      <a href="a-propos.html">À propos</a>
+      <button class="mobile-ar" onclick="window.location.href='./AR.html'">Lancer l'AR</button>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="desc-page" aria-label="Description de l'œuvre">
+  <div class="desc-inner">
+    <div class="desc-image">
+      <div class="desc-frame">
+        <img src="assets/img/aime picassiette.png" alt="Portrait Cubiste" />
+      </div>
+    </div>
+    <div class="desc-content">
+      <p class="desc-eyebrow">Présentation</p>
+      <h1 class="desc-title">Portrait Cubiste</h1>
+      <div class="desc-divider"></div>
+      <p class="desc-text">Aimer ou ne pas Aimer représente un individu complexe, capable d’organiser une soirée de A à Z… puis d’en profiter comme si ce n’était absolument pas lui le responsable.À première vue, tout semble structuré : posture calme, regard posé, environnement maîtrisé. Mais en s’attardant un peu, on comprend vite que chaque forme géométrique correspond à une décision prise “sur le moment”, souvent après un “t’inquiète ça passe”.Le personnage illustre parfaitement ce paradoxe moderne : gérer une organisation carrée tout en gardant une capacité impressionnante à se laisser porter par l’ambiance. Certains détails laissent penser qu’il sait exactement ce qu’il fait… d’autres suggèrent fortement l’inverse..</p>
+      <div class="desc-meta">
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Auteur</span>
+          <span class="desc-meta-value">Pablo du BDE</span>
+        </div>
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Année</span>
+          <span class="desc-meta-value">2019–2026</span>
+        </div>
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Technique</span>
+          <span class="desc-meta-value">Huile sur toile</span>
+        </div>
+        <div class="desc-meta-item">
+          <span class="desc-meta-label">Dimensions</span>
+          <span class="desc-meta-value">65 cm × 50 cm</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html"><img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum"></a>
+      <p class="footer-tagline">Un lieu de rencontre entre l'art, l'histoire et l'émotion.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigation :</h5>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="#">Présentation</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Autres liens :</h5>
+      <ul>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">Expositions</a></li>
+        <li><a href="#">Informations pratiques</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Suivez nous :</h5>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const nav    = document.getElementById('mainNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>

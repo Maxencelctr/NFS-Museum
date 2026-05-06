@@ -8,22 +8,23 @@
 </head>
 <body>
 
-<!-- ══ HEADER ══ -->
 <header class="site-header">
     <div class="header-inner">
-        <a href="accueil.html" class="logo">
-            <img src="assets/img/NFSmuseum.png" alt="Logo du site" width="90">
+        <a href="index.html" class="logo-link">
+            <img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum" class="logo-img">
         </a>
-        <nav class="main-nav" aria-label="Navigation principale">
-            <a href="accueil.html" class="active">Accueil</a>
-            <a href="#">Présentation</a>
+        <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="oeuvres.html">Oeuvres</a>
             <a href="a-propos.html">À propos</a>
-            <button onclick="window.location.href='./AR.html'">     Lancer l'AR </button>
+            <button class="mobile-ar" onclick="window.location.href='./AR.html'">Lancer l'AR</button>
         </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </div>
 </header>
 
-<!-- ══ HERO ══ -->
 <section class="hero" aria-label="Section héro">
     <div class="hero-content">
         <p class="hero-eyebrow">Découvrir, Comprendre, S'émerveiller</p>
@@ -31,23 +32,18 @@
         <p class="hero-body">
             Explorez nos collections permanentes et laissez-vous surprendre par des œuvres venues de différentes époques. Plongez dans un univers où chaque pièce raconte une histoire unique et intemporelle, au cœur d'un lieu dédié à la culture et à l'émotion.
         </p>
-        <a href="#" class="btn-outline">Découvrir l'exposition</a>
+        <a href="oeuvres.html" class="btn-outline">Découvrir les Oeuvres</a>
     </div>
 </section>
 
-<!-- ══ EXPOSITION TEMPORAIRE – Lumières Impressionnistes ══ -->
 <section class="expo-split" aria-label="Lumières Impressionnistes">
     <div class="expo-img-wrap">
-        <img
-                src="assets/img/claude-monet-tableau.jpg"
-                alt="Tableau impressionniste exposé au musée"
-        />
+        <img src="assets/img/claude-monet-tableau.jpg" alt="Tableau impressionniste exposé au musée" />
         <div class="expo-img-label">
             <strong>Exposition en cours</strong>
             15.09.2024<br>– 26.10.2024
         </div>
     </div>
-
     <div>
         <p class="expo-eyebrow">Exposition temporaire</p>
         <h2>Lumières<br>Impressionnistes</h2>
@@ -58,77 +54,76 @@
     </div>
 </section>
 
-<!-- ══ UN PATRIMOINE À EXPLORER ══ -->
 <section class="patrimoine" aria-label="Un patrimoine à explorer">
     <div>
-        <p class="patrimoine-label">Exposition temporaire</p>
+        <p class="patrimoine-label">Nos œuvres</p>
         <h2>Un patrimoine<br>à explorer</h2>
     </div>
-
     <div class="categories">
         <div class="cat-item">
-            <img src="assets/img/claude-monet-tableau.jpg" alt="Peintures du musée" />
-            <a href="#" class="cat-link">Peintures &nbsp;→</a>
+            <a href="description-dacostos.html">
+                <img src="assets/img/dacostos.jpg" alt="Buste de DaCosta" />
+            </a>
+            <a href="description-dacostos.html" class="cat-link">Dacostos &nbsp;→</a>
         </div>
         <div class="cat-item">
-            <img src="assets/img/Paul gauguin.jpg" alt="Sculptures du musée" />
-            <a href="#" class="cat-link">Sculptures &nbsp;→</a>
+            <a href="description-alana-lisa.html">
+                <img src="assets/img/alana lisa.png" alt="Alana Lisa" />
+            </a>
+            <a href="description-alana-lisa.html" class="cat-link">Alana Lisa &nbsp;→</a>
         </div>
         <div class="cat-item">
-            <img src="assets/img/henri de toulouse.jpg" alt="Photographies du musée" />
-            <a href="#" class="cat-link">Photographies &nbsp;→</a>
+            <a href="description-aime-picassiette.html">
+                <img src="assets/img/aime picassiette.png" alt="Portrait Cubiste" />
+            </a>
+            <a href="description-aime-picassiette.html" class="cat-link">Aimer ou ne pas Aimer &nbsp;→</a>
+        </div>
+        <div class="cat-item">
+            <a href="description-maxime-musee.html">
+                <img src="assets/img/maxime musee.jpg" alt="Gala 2026" />
+            </a>
+            <a href="description-maxime-musee.html" class="cat-link">Maximus Communicatus &nbsp;→</a>
+        </div>
+        <div class="cat-item">
+            <a href="description-gala-monet.html">
+                <img src="assets/img/gala claude monet.jpg" alt="La Gala Impressionniste" />
+            </a>
+            <a href="description-gala-monet.html" class="cat-link">Les Apôtres du Gala &nbsp;→</a>
         </div>
     </div>
 </section>
 
-<!-- ══ INFO BAR ══ -->
 <div class="info-bar">
     <div class="info-bar-inner">
         <div class="info-block">
-            <h4>Horraires</h4>
-            <p>
-                Du Mardi au vendredi<br>
-                9h – 12h &nbsp;et&nbsp; 13h – 18h<br>
-                Fermer le Lundi
-            </p>
+            <h4>Horaires</h4>
+            <p>Du Mardi au vendredi<br>9h – 12h &nbsp;et&nbsp; 13h – 18h<br>Fermé le Lundi</p>
         </div>
         <div class="info-block">
             <h4>Adresse</h4>
-            <address>
-                10 Rue du Général Sarrail<br>
-                <a href="#">76000 Rouen</a>
-            </address>
+            <address>10 Rue du Général Sarrail<br><a href="#">76000 Rouen</a></address>
         </div>
         <div class="info-block">
             <h4>Tarifs</h4>
-            <p>
-                Tarifs étudiant : 10<br>
-                Plein Tarif : 15<br>
-                Tarifs senior : 8
-            </p>
+            <p>Tarifs étudiant : 10 €<br>Plein Tarif : 15 €<br>Tarifs senior : 8 €</p>
         </div>
     </div>
 </div>
 
-<!-- ══ FOOTER ══ -->
 <footer class="site-footer">
     <div class="footer-inner">
         <div class="footer-brand">
-            <a href="accueil.html" class="logo">
-                <img src="assets/img/NFSmuseum.png" alt="Logo du site" width="90">
-            </a>
+            <a href="index.html"><img src="assets/img/NFSmuseum.png" alt="Logo NFS Museum"></a>
             <p class="footer-tagline">Un lieu de rencontre entre l'art, l'histoire et l'émotion.</p>
         </div>
-
         <div class="footer-col">
             <h5>Navigation :</h5>
             <ul>
-                <li><a href="accueil.html">Accueil</a></li>
-                <li><a href="#">Présentation</a></li>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#">Oeuvres</a></li>
                 <li><a href="a-propos.html">À propos</a></li>
             </ul>
         </div>
-
         <div class="footer-col">
             <h5>Autres liens :</h5>
             <ul>
@@ -137,13 +132,20 @@
                 <li><a href="#">Informations pratiques</a></li>
             </ul>
         </div>
-
         <div class="footer-col">
             <h5>Suivez nous :</h5>
         </div>
-
     </div>
 </footer>
 
+<script>
+    const toggle = document.getElementById('navToggle');
+    const nav    = document.getElementById('mainNav');
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', open);
+    });
+</script>
 </body>
 </html>
